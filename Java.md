@@ -1,1 +1,110 @@
 <ins>Java</ins> is a high-level, object-oriented programming language developed by Sun Microsystems in 1995. It is platform-independent, which means we can write code once and run it anywhere using the Java Virtual Machine (JVM). Java is mostly used for building desktop applications, web applications, Android apps, and enterprise systems.
+
+### Java Datatypes :-
+<p align="center" width="100%">
+<img src="https://github.com/user-attachments/assets/3f288063-ba12-4d7b-bfb4-bda76de08f49" width="480">
+</p>
+
+### Decision Making in Java (if, if-else, switch, break, continue, jump) :- 
+A programming language uses control statements to control the flow of execution of a program based on certain conditions. These are used to cause the flow of execution to advance and branch based on changes to the state of a program. Java provides several control statements to manage program flow, including:
+
+ * Conditional Statements: if, if-else, nested-if, if-else-if
+ * Switch-Case: For multiple fixed-value checks
+ * Jump Statements: break, continue, return
+
+### Java if Statement :-
+The if statement is the most simple decision-making statement. It is used to decide whether a certain statement or block of statements will be executed or not i.e. if a certain condition is true then a block of statements is executed otherwise not. 
+
+**Syntax**:                                             
+
+     if(condition)  { 
+
+     // Statements to execute if   
+
+     // condition is true 
+
+     }
+
+### Java if-else Statement :-
+The if statement alone tells us that if a condition is true it will execute a block of statements and if the condition is false it won't. But what if we want to do something else if the condition is false? Here, comes the "else" statement. We can use the else statement with the if statement to execute a block of code when the condition is false. 
+
+**Syntax**: 
+
+    if(condition){
+
+    // Executes this block if     
+
+    // condition is true
+
+    }else{
+
+    // Executes this block if     
+
+    // condition is false
+
+    }
+
+### Java nested-if Statement :- 
+A nested if is an if statement that is the target of another if or else. Nested if statements mean an if statement inside an if statement. Yes, java allows us to nest if statements within if statements. i.e, we can place an if statement inside another if statement. 
+
+**Syntax:** 
+
+    if (condition1)  {    
+
+    // Executes when condition1 is true    
+
+    if (condition2)
+
+    {       
+
+    // Executes when condition2 is true    
+
+    } 
+
+    }
+
+### Java if-else-if ladder :- 
+Here, a user can decide among multiple options.The if statements are executed from the top down. As soon as one of the conditions controlling the if is true, the statement associated with that 'if' is executed, and the rest of the ladder is bypassed. If none of the conditions is true, then the final else statement will be executed. There can be as many as 'else if' blocks associated with one 'if' block but only one 'else' block is allowed with one 'if' block.
+
+**Syntax**:
+
+    if (condition1) {
+
+    // code to be executed if condition1 is true
+
+    } else if (condition2) {
+
+    // code to be executed if condition2 is true
+
+    } else {
+
+    // code to be executed if all conditions are false
+
+    }
+
+### Java Switch Case :- 
+The switch statement is a multiway branch statement. It provides an easy way to dispatch execution to different parts of code based on the value of the expression. 
+
+**Syntax**: 
+
+    switch (expression) {
+
+    case value1:
+
+    // code to be executed if expression == value1
+
+    break;
+
+    case value2:
+
+    // code to be executed if expression == value2
+
+    break;
+
+    // more cases...
+
+    default:
+
+    // code to be executed if no cases match
+
+    }
