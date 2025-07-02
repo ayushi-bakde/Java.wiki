@@ -188,3 +188,43 @@ Syntax:
     while (condition) {
     // code to be executed
     }
+
+For eg.
+
+    // Java program to demonstrates 
+    // the working of while loop
+    import java.io.*;
+    class Geeks {
+      public static void main(String[] args) {
+          int i = 0;
+          while (i <= 10) {
+            System.out.print(i + " ");
+            i++;
+          }
+       }
+    }
+
+3. do-while Loop :- 
+The do-while loop ensures that the code block executes at least once before checking the condition.
+
+Syntax:
+
+    do {
+     // code to be executed
+    } while (condition);
+
+For eg.
+
+     // Java program to demonstrates 
+    // the working of do-while loop
+    import java.io.*;
+
+     class Geeks {
+          public static void main(String[] args) {
+              int i = 0;
+              do {
+                System.out.print(i + " ");
+                i++;
+              } while (i <= 10);
+          }
+     }
