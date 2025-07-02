@@ -121,21 +121,70 @@ Java supports three jump statements: break, continue and return. These three sta
 
 For eg. :- 
 
-    // Java program to demonstrates the use of continue in an if statement
+        // Java program to demonstrates the use of continue in an if statement
 
-    import java.util.*;
-    class Geeks {
-    public static void main(String args[])
-    {
-    for (int i = 0; i < 10; i++) {
+        import java.util.*;
+        class Geeks {
+          public static void main(String args[]) {
+             for (int i = 0; i < 10; i++) {
           
-            // If the number is even
-            // skip and continue
-            if (i % 2 == 0)
+                // If the number is even
+                // skip and continue
+                if (i % 2 == 0)
                 continue;
 
-            // If number is odd, print it
-            System.out.print(i + " ");
-        }
+                // If number is odd, print it
+                System.out.print(i + " ");
+             }
+          }
+       }
+
+### Java Loops
+
+In Java, there are three types of Loops, which are listed below:
+
+* for loop
+* while loop
+* do-while loop
+
+1. for loop :- 
+The for loop is used when we know the number of iterations (we know how many times we want to repeat a task). The for statement includes the initialization, condition, and increment/decrement in one line. 
+
+Syntax:
+
+    for (initialization; condition; increment/decrement) {
+
+    // code to be executed
     }
-}
+
+Enhanced for loop (for each)
+This loop is used to iterate over arrays or collections.
+
+Syntax:
+
+    for (dataType variable : arrayOrCollection) {
+
+    // code to be executed
+    }
+
+    // Java program to demonstrate 
+    // the working of for each loop
+    import java.io.*;
+
+    class Geeks {
+      public static void main(String[] args) {
+         String[] names = { "Sweta", "Gudly", "Amiya" };
+         for (String name : names) {
+            System.out.println("Name: " + name);
+         }
+      }
+    }
+
+2. while Loop :- 
+A while loop is used when we want to check the condition before executing the loop body.
+
+Syntax:
+
+    while (condition) {
+    // code to be executed
+    }
