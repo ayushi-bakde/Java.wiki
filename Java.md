@@ -228,3 +228,22 @@ For eg.
               } while (i <= 10);
           }
      }
+
+### Java Continue Statement
+In Java, the continue statement is used inside the loops such as for, while, and do-while to skip the current iteration and move directly to the next iteration of the loop.
+
+Example:
+
+       // Java Program to illustrate the use of continue statement
+       public class Geeks {
+          public static void main(String args[]) {      
+           // For loop for iteration
+           for (int i = 0; i <=5; i++) {
+              // Check condition for continue
+              // skip the execution of loop when i==3                  
+               if (i == 3)
+                  continue;
+                  System.out.print(i + " ");
+           }
+        }
+      }
