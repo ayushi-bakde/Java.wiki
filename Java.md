@@ -433,6 +433,58 @@ Now , we have created an Array with or without the values stored in it. Access b
 ### Common Operations
 The below table demonstrates the common array operations
 
-|one|two|three|
-|four|five|six|
+
+Operation | Example
+-- | --
+Sort | Arrays.sort(arr);
+Search | Arrays.binarySearch(arr, key);
+Copy | int[] copy = Arrays.copyOf(arr, len);
+Fill | Arrays.fill(arr, 0);
+
+***
+
+## Advantages of Java Arrays
+
+_**Efficient Access**_ :- Accessing an element by its index is fast and has constant time complexity, O(1).
+
+_**Memory Management**_ :- Arrays have fixed size, which makes memory management straightforward and predictable.
+
+_**Data Organization**_ :- Arrays help organize data in a structured manner, making it easier to manage related elements.
+
+## Disadvantages of Java Arrays
+
+_**Fixed Size**_ :- Once an array is created, its size cannot be changed, which can lead to memory waste if the size is overestimated or insufficient storage if underestimated.
+
+_**Type Homogeneity**_ :- Arrays can only store elements of the same data type, which may require additional handling for mixed types of data.
+
+_**Insertion and Deletion**_ :- Inserting or deleting elements, especially in the middle of an array, can be costly as it may require shifting elements.
+
+## Common Mistakes To Avoid
+
+The common mistakes that can occur when working with arrays in Java are listed below:
+
+_**Accessing Out-of-Bounds Index**_ :- When we try to access an index that is outside the range of the array (i.e, negative index or index greater than or equal to the array's length) it will thrown an index ArrayIndexOutOfBoundsException. Always ensure that the index is within the bounds, which should be between 0 and array.length - 1.
+
+_**Assuming Array Size Can Change**_ :- Java arrays are fixed in size. Attempting to change the size of an array (like adding or removing elements) is not possible directly.
+
+_**Not Initializing Array Elements**_ :- If we create an array but do not explicitly initialize its elements, Java will automatically assign default values based on the type.
+
+* For numeric types (e.g., int, double): The default value is 0.
+* For boolean arrays: The default value is false.
+* For object arrays: The default value is null.
+
+## Best Practices
+The best practices when working with arrays in Java are listed below:
+
+* Use For-Each Loop When Possible (Avoids Index Errors): 
+The for-each loop is a best way to iterate over arrays elements without worrying about index-out-of-bounds errors. It reduces the risk of accessing invalid indices.
+
+* Check Array Length Before Accessing Elements: 
+Always check the length of the array using array.length before attempting to access an element. This helps prevent ArrayIndexOutOfBoundsException.
+
+* Use Arrays.copyOf() Instead of Manual Copying: 
+If you need to copy an array, use Arrays.copyOf() rather than manually copying each element with a loop.
+
+* Prefer ArrayList if Dynamic Resizing is Needed: 
+If you require a collection that can dynamically resize (add or remove elements), consider using ArrayList instead of an array.
 
