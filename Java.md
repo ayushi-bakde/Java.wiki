@@ -275,3 +275,97 @@ Example:
           }
        }
     }
+
+
+# Arrays in Java
+
+Arrays in Java are one of the most fundamental data structures that allow us to store multiple values of the same type in a single variable. They are useful for storing and managing collections of data. Arrays in Java are objects, which makes them work differently from C/C++ in terms of memory management. For primitive arrays, elements are stored in a contiguous memory location, For non-primitive arrays, references are stored at contiguous locations, but the actual objects may be at different locations in memory.
+
+### Key features of Arrays:
+
+* Contiguous Memory Allocation (for Primitives): Java array elements are stored in continuous memory locations, which means that the elements are placed next to each other in memory.
+* Zero-based Indexing: The first element of the array is at index 0.
+* Fixed Length: Once an array is created, its size is fixed and cannot be changed.
+* Can Store Primitives & Objects: Java arrays can hold both primitive types (like int, char, boolean, etc.) and objects (like String, Integer, etc.)
+
+Example: This example demonstrates how to initialize an array and traverse it using a for loop to print each element.
+
+           public class Main {
+             public static void main(String[] args) {
+
+             // initializing array
+            int[] arr = { 1, 2, 3, 4, 5 };
+
+            // size of array
+            int n = arr.length;
+
+            // traversing array
+            for (int i = 0; i < n; i++)
+                System.out.print(arr[i] + " ");
+            }
+          }
+
+# Basics of Arrays in Java
+There are some basic operations we can start with as mentioned below:
+
+1. Array Declaration
+To declare an array in Java, use the following syntax: 
+    
+        type[] arrayName;
+
+* type: The data type of the array elements (e.g., int, String).
+* arrayName: The name of the array.
+
+Note: The array is not yet initialized.
+
+2. Create an Array
+To create an array, you need to allocate memory for it using the [new keyword].
+
+        // Creating an array of 5 integers
+        int[] numbers = new int[5]; 
+
+This statement initializes the numbers array to hold 5 integers. The default value for each element is 0.
+
+3. Access an Element of an Array
+We can access array elements using their index, which starts from 0:
+
+        // Setting the first element of the array
+        numbers[0] = 10; 
+
+        // Accessing the first element
+        int firstElement = numbers[0]; 
+
+The first line sets the value of the first element to 10. The second line retrieves the value of the first element.
+
+4. Change an Array Element
+To change an element, assign a new value to a specific index:
+
+           // Changing the first element to 20
+           numbers[0] = 20; 
+
+5. Array Length
+We can get the length of an array using the length property:
+
+           // Getting the length of the array
+          int length = numbers.length; 
+ 
+Now, we have completed with basic operations so let us go through the in-depth concepts of Java Arrays, through the diagrams, examples, and explanations.
+
+# In-Depth Concepts of Java Array
+Following are some important points about Java arrays.
+
+### Array Properties
+* In Java, all arrays are dynamically allocated.
+* Arrays may be stored in contiguous memory [consecutive memory locations].
+* Since arrays are objects in Java, we can find their length using the object property length. This is different from C/C++, where we find  length using size of.
+* A Java array variable can also be declared like other variables with [] after the data type.
+* The variables in the array are ordered, and each has an index beginning with 0.
+* Java array can also be used as a static field, a local variable, or a method parameter.
+
+An array can contain primitives (int, char, etc.) and object (or non-primitive) references of a class, depending on the definition of the array. In the case of primitive data types, the actual values might be stored in contiguous memory locations (JVM does not guarantee this behavior). In the case of class objects, the actual objects are stored in a heap segment.
+
+Java Arrays
+
+![image](https://github.com/user-attachments/assets/e804518a-15b3-4b22-836a-6b0773c29b40)
+
+Note: This storage of arrays helps us randomly access the elements of an array [Support Random Access].
