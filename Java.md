@@ -488,3 +488,112 @@ If you need to copy an array, use Arrays.copyOf() rather than manually copying e
 * Prefer ArrayList if Dynamic Resizing is Needed: 
 If you require a collection that can dynamically resize (add or remove elements), consider using ArrayList instead of an array.
 
+# Java Strings
+
+In Java, a String is the type of object that can store a sequence of characters enclosed by double quotes, and every character is stored in 16 bits, i.e., using UTF 16-bit encoding. A string acts the same as an array of characters. Java provides a robust and flexible API for handling strings, allowing for various operations such as concatenation, comparison, and manipulation.
+
+Example:  
+
+String name = "Geeks";
+
+String num = "1234"
+
+### Ways of Creating a Java String
+
+There are two ways to create a string in Java: 
+
+* String Literal
+* Using new Keyword
+Syntax:  <String_Type> <string_variable> = "<sequence_of_string>";  
+
+### 1. String literal (Static Memory)
+To make Java more memory efficient (because no new objects are created if it exists already in the string constant pool). 
+
+**Example: String demoString = “GeeksforGeeks”;**
+
+### 2. Using new keyword (Heap Memory)
+
+* String s = new String("Welcome");
+* In such a case, JVM will create a new string object in normal (non-pool) heap memory and the literal "Welcome" will be placed in the string constant pool. The variable s will refer to the object in the heap (non-pool)
+
+In the given example only one object will be created. Firstly JVM will not find any string object with the value "Welcome" in the string constant pool, so it will create a new object. After that it will find the string with the value "Welcome" in the pool, it will not create a new object but will return the reference to the same instance.
+
+**Example: String demoString = new String (“GeeksforGeeks”);**
+
+## Interfaces and Classes in Strings in Java
+
+1. CharBuffer: This class implements the CharSequence interface. This class is used to allow character buffers to be used in place of CharSequences. An example of such usage is the regular-expression package java.util.regex.
+2. String: It is a sequence of characters. In Java, objects of String are immutable which means a constant and cannot be changed once created.
+
+## CharSequence Interface
+
+CharSequence Interface is used for representing the sequence of Characters in Java. Classes that are implemented using the CharSequence interface are mentioned below and these provides much of functionality like substring, lastoccurence, first occurence, concatenate , toupper, tolower etc.
+
+1. String
+2. StringBuffer
+3. StringBuilder
+
+### 1. String
+
+String is an immutable class which means a constant and cannot be changed once created and if wish to change , we need to create an new object and even the functionality it provides like toupper, tolower, etc all these return a new object , its not modify the original object. It is automatically thread safe.
+
+Syntax:
+
+            // Method 1
+            String str= "geeks";
+
+           // Method 2 
+           String str= new String("geeks")
+
+### 2. StringBuffer
+
+StringBuffer is a peer class of String, it is mutable in nature and it is thread safe class , we can use it when we have multi threaded environment and shared object of string buffer i.e, used by mutiple thread. As it is thread safe so there is extra overhead, so it is mainly used for multithreaded program.
+
+Syntax:
+
+                StringBuffer demoString = new StringBuffer("GeeksforGeeks");
+
+### 3. StringBuilder
+
+StringBuilder in Java represents an alternative to String and StringBuffer Class, as it creates a mutable sequence of characters and it is not thread safe. It is used only within the thread , so there is no extra overhead , so it is mainly used for single threaded program.
+
+Syntax:
+
+                StringBuilder demoString = new StringBuilder(); demoString.append("GFG"); 
+
+### 4. StringTokenizer
+
+StringTokenizer class in Java is used to break a string into tokens. 
+
+Example:
+<p align="center" width="100%">
+<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/f4c900cd-163e-469f-a32c-31069ab5e332" />
+</p>
+
+## String Methods in Java
+
+
+String Methods | Description
+-- | --
+[int length()](https://www.geeksforgeeks.org/java-string-length-method-with-examples/) | Returns the number of characters in the String.
+[Char charAt(int i)](https://www.geeksforgeeks.org/java-string-charat-method-example/) | Returns the character at ith index.
+[String substring (int i)](https://www.geeksforgeeks.org/substring-in-java/) | Return the substring from the ith  index character to end.
+[String substring (int i, int j)](https://www.geeksforgeeks.org/substring-in-java/) | Returns the substring from i to j-1 index.
+[String concat( String str)](https://www.geeksforgeeks.org/java-string-concat-examples/) | Concatenates specified string to the end of this string.
+[int indexOf (String s)](https://www.geeksforgeeks.org/java-string-indexof/) | Returns the index within the string of the first occurrence of the specified string.If String s is not present in input string then -1 is returned as the default value.
+[int indexOf (String s, int i)](https://www.geeksforgeeks.org/java-string-indexof/) | Returns the index within the string of the first occurrence of the specified string, starting at the specified index.
+[Int lastIndexOf( String s)](https://www.geeksforgeeks.org/java-lang-string-lastindexof-method/) | Returns the index within the string of the last occurrence of the specified string.If String s is not present in input string then -1 is returned as the default value.
+[boolean equals( Object otherObj)](https://www.geeksforgeeks.org/boolean-equals-method-in-java-with-examples/) | Compares this string to the specified object.
+[boolean  equalsIgnoreCase (String anotherString)](https://www.geeksforgeeks.org/java/java-string-equalsignorecase-method-with-examples/) | Compares string to another string, ignoring case considerations.
+[int compareTo( String anotherString)](https://www.geeksforgeeks.org/java-lang-string-compareto/) | Compares two string lexicographically.
+[int compareToIgnoreCase( String anotherString) ](https://www.geeksforgeeks.org/java-string-compareto-method-with-examples/) | Compares two string lexicographically, ignoring case considerations.Note: In this case, it will not consider case of a letter (it will ignore whether it is uppercase or lowercase).
+[String toLowerCase()](https://www.geeksforgeeks.org/java-string-tolowercase-examples/) | Converts all the characters in the String to lower case.
+[String toUpperCase()](https://www.geeksforgeeks.org/java-touppercase-examples/) | Converts all the characters in the String to upper case.
+[String trim()](https://www.geeksforgeeks.org/java-string-trim-method-example/) | Returns the copy of the String, by removing whitespaces at both ends. It does not affect whitespaces in the middle.
+[String replace (char oldChar, char newChar)](https://www.geeksforgeeks.org/java-lang-string-replace-method-java/) | Returns new string by replacing all occurrences of oldChar with newChar.Note: s1 is still feeksforfeeks and s2 is geeksgorgeeks
+[boolean contains(CharSequence sequence)](https://www.geeksforgeeks.org/java-string-contains-method-example/) | Returns true if string contains contains the given string.
+[Char[] toCharArray():](https://www.geeksforgeeks.org/java-string-tochararray-example/) | Converts this String to a new character array.
+[boolean startsWith(String prefix)](https://www.geeksforgeeks.org/string-startswith-method-in-java-with-examples/) | Return true if string starts with this prefix.
+
+
+
