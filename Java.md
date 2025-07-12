@@ -595,5 +595,120 @@ String Methods | Description
 [Char[] toCharArray():](https://www.geeksforgeeks.org/java-string-tochararray-example/) | Converts this String to a new character array.
 [boolean startsWith(String prefix)](https://www.geeksforgeeks.org/string-startswith-method-in-java-with-examples/) | Return true if string starts with this prefix.
 
+# StringBuffer Class in Java
 
+### Features of StringBuffer Class
+
+The key features of StringBuffer class are listed below:
+
+* Unlike String, we can modify the content of the StringBuffer without creating a new object.
+* StringBuffer has an initial capacity, and it can also be adjusted later with the help of the ensureCapacity() method.
+* With the help of the append() method, we can add characters, strings, or objects at the end of the StringBuffer.
+* With the help of the insert() method, we can insert characters, strings, or objects at a specified position in the StringBuffer.
+* With the help of the delete() method, we can remove characters from the StringBuffer.
+* With the help of reverse() method, we can reverse the order of characters in the StringBuffer.
+
+                  //Demonstrating String Buffer
+                  public class Geeks {
+                   public static void main(String[] args){
+      
+      	             // Creating StringBuffer
+                     StringBuffer s = new StringBuffer();
+      
+      	            // Adding elements in StringBuffer
+                    s.append("Hello");
+                    s.append(" ");
+                    s.append("world");
+        
+      	            // String with the StringBuffer value
+      	            String str = s.toString();
+                    System.out.println(str);
+                }
+              }
+
+### Examples of Java StringBuffer Method
+
+**1. append() Method**
+
+The append() method concatenates the given argument with this string.
+
+Example: 
+
+                  import java.io.*;
+                    class Geeks {
+                    public static void main(String args[]) {
+                      StringBuffer sb = new StringBuffer("Hello ");
+                      sb.append("Java"); // now original string is changed
+                      System.out.println(sb);
+                    }
+                  } Output: Hello Java
+
+
+**2. insert() Method**
+
+The insert() method inserts the given string with this string at the given position. 
+
+Example:
+
+
+                    import java.io.*;
+                    class Geeks {
+                    public static void main(String args[]) {
+                      StringBuffer sb = new StringBuffer("Hello ");
+                      sb.insert(1, "Java"); // now original string is changed
+                      System.out.println(sb);
+                    }
+                  } Output: HJavaello
+
+
+**3. replace() Method**
+
+The replace() method replaces the given string from the specified beginIndex and endIndex-1.
+
+Example: 
+
+
+                    import java.io.*;
+                    class Geeks {
+                    public static void main(String args[]) {
+                      StringBuffer sb = new StringBuffer("Hello");
+                      sb.replace(1, 3, "Java");
+                      System.out.println(sb);
+                    }
+                  } Output: HJavalo
+
+               
+
+**4. delete() Method**
+
+The delete() method is used to delete the string from the specified beginIndex to endIndex-1.
+
+Example:
+
+
+                   
+                    import java.io.*;
+                    class Geeks {
+                    public static void main(String args[]) {
+                      StringBuffer sb = new StringBuffer("Hello");
+                      sb.delete(1, 3);
+                      System.out.println(sb);
+                    }
+                  } Output: Hlo
+
+
+**5. reverse() Method**
+
+The reverse() method of the StringBuffer class reverses the current string. 
+
+Example: 
+
+                   import java.io.* ;
+                   class Geeks {
+                     public static void main(String args[]) {
+                       StringBuffer sb = new StringBuffer("Hello");
+                       sb.reverse();
+                       System.out.println(sb);
+                     }
+                   } Output: olleH
 
